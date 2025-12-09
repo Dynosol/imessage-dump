@@ -1,0 +1,8 @@
+[project]
+name = "imessage-dump"
+version = "0.1.0"
+description = "Dump macOS iMessage chat.db into a standalone SQLite database"
+requires-python = ">=3.8"
+
+[project.scripts]
+imessage-dump = "dump_imessage_db:dump_imessage_db"
